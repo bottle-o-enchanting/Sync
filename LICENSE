@@ -1,0 +1,70 @@
+Sync License
+
+Copyright (c) 2026 bottle-o-enchanting and Sync contributors
+
+Official repository: https://github.com/bottle-o-enchanting/Sync
+
+1. What you can do
+
+You may use Sync for free, for personal and non-commercial purposes.
+You may share Sync with others and show it in videos, streams, articles
+and posts. This includes channels and platforms that pay creators, as long
+as you do not sell the software itself.
+
+2. Official links only
+
+When you share, recommend or link to Sync, you must use the official
+repository and its Releases page listed above. You may not host, upload or
+redistribute the installer or the app from any other place, and you may not
+share modified builds as if they were Sync.
+
+3. No selling or commercial use
+
+You may not sell Sync, charge for access to it, bundle it with a paid
+product or service, or use it for any commercial purpose.
+
+4. Source code and credit
+
+You may read the source code and learn from it. You may not copy the code,
+or parts of it, into another project unless you:
+
+  a. give clear credit to the author and contributors of Sync,
+  b. link to the official repository, and
+  c. keep your project free and non-commercial, unless you have written
+     permission from the author.
+
+Credit example: "Based on Sync by bottle-o-enchanting and contributors
+(https://github.com/bottle-o-enchanting/Sync)".
+
+5. Third-party software
+
+Sync uses third-party libraries and tools, including websockets, keyboard,
+Pillow, emoji, PyInstaller and Inno Setup. They stay under their own
+licenses. This license does not change them.
+
+6. Contributions
+
+If you submit code or ideas to Sync, you agree that the author may use them
+in Sync under this license.
+
+7. Ending of this license
+
+If you break these terms, your permission to use Sync ends. Permission can
+be given again only by the author.
+
+8. No warranty
+
+Sync is provided "as is", without any warranty. The author does not promise
+bug fixes, updates, support or that the service will always be available.
+The author is not responsible for any damage, loss or problems caused by
+using Sync.
+
+9. No affiliation
+
+Sync is an independent project. It is not affiliated with Mojang,
+Microsoft or any Minecraft server or network.
+
+10. Permission
+
+To ask for permission to do something this license does not allow, contact
+the author using the methods provided.
